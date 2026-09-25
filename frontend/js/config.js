@@ -17,5 +17,5 @@ window.PW_CONFIG = {
   // Running the backend directly with uvicorn and opening this folder with a
   // plain static file server? Point this at the backend instead, e.g.:
   //   API_BASE_URL: "http://localhost:8000/api"
-  API_BASE_URL: "/api"
+  API_BASE_URL: "https://pathfinder-backend-qfrp.onrender.com/api"
 };
