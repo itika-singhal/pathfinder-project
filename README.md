@@ -86,7 +86,7 @@ Open **http://localhost:5173** in your browser — that's the app.
 
 ---
 
-## Deploying it https://lnkd.in/gUSh3uxW
+## Deploying it https://pathfinder-frontend-qfrp.onrender.com/
 
 The easiest path: deploy as **one service** — the Express backend builds and
 serves the React frontend's static files, so you only need one deployment.
